@@ -1,5 +1,3 @@
-# Merhaba, ben Eymen 👋
-
 <h2 align="center">Contributions</h2>
 
 <div align="center">
